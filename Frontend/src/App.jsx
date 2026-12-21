@@ -1,9 +1,10 @@
+import Sidebar from "./components/Sidebar"
 
 
 const App = () => {
   return (
     <div>
-      <h1 className="text-center text-red-500">Hello, React!</h1>
+      <Sidebar />
     </div>
   )
 }
